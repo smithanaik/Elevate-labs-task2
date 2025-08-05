@@ -39,6 +39,7 @@ public class StudentService {
 			System.out.println("Student with this id is not present");
 		}
 		}
+	
 	//update Student
 	public void UpdateStudent()
 	{
@@ -63,6 +64,7 @@ public class StudentService {
 			System.out.println("Student details updated successfully");
 		}
 	}
+	
 		//delete student record by id
 		public void DeleteStudent() {
 			System.out.println("Enter id; ");
@@ -85,7 +87,8 @@ public class StudentService {
 				System.out.println("Student details deleted successfully");
 			}
 		}
-//		add new student record
+		
+    //add new student record
 		public void AddStudent()
 		{
 			System.out.println("Enter id: ");
@@ -100,6 +103,7 @@ public class StudentService {
 			System.out.println(stu);
 			System.out.println("Student details added successfuly");
 		}
+		
 		//view all the student records
 		
 		public void ViewAllStudent()
